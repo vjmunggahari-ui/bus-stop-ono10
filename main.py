@@ -36,7 +36,7 @@ def verify(path: Path) -> None:
     assert text.count("\n") == 1
     stripped = text.strip()
     assert stripped == SENTENCE
-    assert 1 <= len(stripped) <= 280
+    assert len(stripped) == 157
     assert stripped.endswith(".")
     assert stripped.count(".") == 1
     assert "!" not in stripped and "?" not in stripped
